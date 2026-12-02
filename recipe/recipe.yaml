@@ -43,7 +43,7 @@ requirements:
     - portaudio
     - xxhash
     - zlib
-    - qt
+    # vrsplayer only uses Qt Core, Gui and Widgets from qt-main.
     - qt-main
     - if: linux
       then:
