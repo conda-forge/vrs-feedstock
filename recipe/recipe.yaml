@@ -21,7 +21,7 @@ source:
     target_directory: ocean
 
 build:
-  number: 15
+  number: 16
   script:
     - if: unix
       then: bash "${RECIPE_DIR}/build.sh"
@@ -43,7 +43,7 @@ requirements:
     - portaudio
     - xxhash
     - zlib
-    - qt
+    # vrsplayer only uses Qt Core, Gui and Widgets from qt-main.
     - qt-main
     - if: linux
       then:
